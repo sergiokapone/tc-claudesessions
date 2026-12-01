@@ -24,4 +24,5 @@
 ; UpdateCommand=            ; Enter on a newer version runs this ({claude} {version} {channel}); default: update.cmd next to the claude launcher, else "claude update"
 ; Settings=1                ; 0 = no Settings folder (environment, skills, agents, MCP servers, CLAUDE.md, settings.json)
 ; Overview=1                ; 0 = no "Overview" entry in the folders (F3 on it sums the folder up)
+; WorkDir=1                 ; 0 = no "-> Working folder" entry in the project folders (Enter on it goes to the project folder)
 ; Log=0                     ; 1 = write what Total Commander asks the plugin for into ClaudeSessions.log (for bug reports)
