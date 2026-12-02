@@ -1,7 +1,12 @@
-## ClaudeSessions 1.6 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.7 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.7
+- Titles given with `/rename` in Claude Code are shown (they win over the automatic title).
+- File system: **▶ New session** in every project folder: Enter starts `claude` in the project folder (`NewSession=0` removes it). Alt+Enter on a session has **Resume as a copy** (`--fork-session`: the original stays as it is).
+- File system: **→ Working folder** opens the project folder in the other panel, and is dated so that it comes last when sorted by date.
 
 ### What's new in 1.6
-- File system: every project folder has a **→ Working folder** entry; Enter goes to the project folder itself (`WorkDir=0` in `[fs]` removes it).
+- File system: every project folder has a **→ Working folder** entry; Enter shows the project folder in the other panel (`WorkDir=0` in `[fs]` removes it).
 - File system: Enter on a session of a project in a drive root (`C:\`) resumes it again (Windows Terminal got a broken start folder).
 
 ### What's new in 1.5
@@ -99,7 +104,7 @@ F3 on any `*.jsonl` shows the conversation in its own terminal-style window:
 Title, Started, LastActive, Messages (prompts), Project, Model, Id, Tokens, OutputTokens, CacheReadTokens for `*.jsonl` files in ordinary folders too (search, sort, columns, tooltips). The field names follow the language of Total Commander (English, Russian, Ukrainian).
 
 ### Install
-Download one of the installers (`ClaudeSessions-WFX/WLX/WDX-1.6.zip`), open it in Total Commander (Enter) and confirm, or take `ClaudeSessions-1.6.zip` with everything and register the files by hand. Lister detect string: `EXT="JSONL" | ([0]=239 & [1]=187 & [2]=191)` (the UTF-8 BOM part is for the texts of the file system: overviews, version, trash, limits; the plugin takes only its own, so Quick View moving on to a session stays in this plugin). Settings: `ClaudeSessions.ini` next to the DLL (see `ClaudeSessions.ini.example`).
+Download one of the installers (`ClaudeSessions-WFX/WLX/WDX-1.7.zip`), open it in Total Commander (Enter) and confirm, or take `ClaudeSessions-1.7.zip` with everything and register the files by hand. Lister detect string: `EXT="JSONL" | ([0]=239 & [1]=187 & [2]=191)` (the UTF-8 BOM part is for the texts of the file system: overviews, version, trash, limits; the plugin takes only its own, so Quick View moving on to a session stays in this plugin). Settings: `ClaudeSessions.ini` next to the DLL (see `ClaudeSessions.ini.example`).
 
 ### Notes
 - Sessions can contain private data (paths, command output, file contents); a Markdown export contains it too. Share exports with care.
