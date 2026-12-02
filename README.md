@@ -1,4 +1,8 @@
-## ClaudeSessions 1.7 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.8 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.8
+- File system: **⌕ Search…** in the root: Enter asks for a text and opens `Search\<text>`, the sessions that contain it (any case, Latin and Cyrillic; nothing is indexed, about a second for 1 GB of sessions). `Search=0` removes the entry.
+- Properties of a session show the model it ended with (not the first one it started with).
 
 ### What's new in 1.7
 - Titles given with `/rename` in Claude Code are shown (they win over the automatic title).
@@ -104,7 +108,7 @@ F3 on any `*.jsonl` shows the conversation in its own terminal-style window:
 Title, Started, LastActive, Messages (prompts), Project, Model, Id, Tokens, OutputTokens, CacheReadTokens for `*.jsonl` files in ordinary folders too (search, sort, columns, tooltips). The field names follow the language of Total Commander (English, Russian, Ukrainian).
 
 ### Install
-Download one of the installers (`ClaudeSessions-WFX/WLX/WDX-1.7.zip`), open it in Total Commander (Enter) and confirm, or take `ClaudeSessions-1.7.zip` with everything and register the files by hand. Lister detect string: `EXT="JSONL" | ([0]=239 & [1]=187 & [2]=191)` (the UTF-8 BOM part is for the texts of the file system: overviews, version, trash, limits; the plugin takes only its own, so Quick View moving on to a session stays in this plugin). Settings: `ClaudeSessions.ini` next to the DLL (see `ClaudeSessions.ini.example`).
+Download one of the installers (`ClaudeSessions-WFX/WLX/WDX-1.8.zip`), open it in Total Commander (Enter) and confirm, or take `ClaudeSessions-1.8.zip` with everything and register the files by hand. Lister detect string: `EXT="JSONL" | ([0]=239 & [1]=187 & [2]=191)` (the UTF-8 BOM part is for the texts of the file system: overviews, version, trash, limits; the plugin takes only its own, so Quick View moving on to a session stays in this plugin). Settings: `ClaudeSessions.ini` next to the DLL (see `ClaudeSessions.ini.example`).
 
 ### Notes
 - Sessions can contain private data (paths, command output, file contents); a Markdown export contains it too. Share exports with care.

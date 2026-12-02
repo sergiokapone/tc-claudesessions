@@ -25,5 +25,6 @@
 ; Settings=1                ; 0 = no Settings folder (environment, skills, agents, MCP servers, CLAUDE.md, settings.json)
 ; Overview=1                ; 0 = no "Overview" entry in the folders (F3 on it sums the folder up)
 ; WorkDir=1                 ; 0 = no "-> Working folder" entry in the project folders (Enter on it shows the project folder in the other panel)
+; Search=1                 ; 0 = no "Search..." entry in the root (Enter on it asks for a text and lists the sessions that contain it)
 ; NewSession=1              ; 0 = no "New session" entry in the project folders (Enter on it starts claude there)
 ; Log=0                     ; 1 = write what Total Commander asks the plugin for into ClaudeSessions.log (for bug reports)
