@@ -20,9 +20,9 @@ FILE SYSTEM (WFX)  "Claude sessions" in Network Neighborhood
   - Columns: prompts, model, date, size; also Title, Started, LastActive, Project, Id and
     Tokens, OutputTokens, CacheReadTokens.
   - F3 = view the conversation, F5 = copy the .jsonl (or a Markdown version, see ExportMd).
-  - "Search..." in the root: Enter asks for a text and opens \Search\<text>, the sessions whose file contains it
+  - "Search..." folder in the root: going into it asks for a text and lists the sessions whose file contains it
     (any case, Latin and Cyrillic; messages, tool results, file names). Enter / F3 / F5 work there as everywhere;
-    "Search" lists the last searches. Nothing is indexed: about a second for 1 GB of sessions.
+    the first line shows the text, Enter on it asks for another. Nothing is indexed: about a second for 1 GB of sessions.
   - Alt+Enter = small menu: go to the real project folder, resume the session, properties.
   - Enter on a session = resume it: opens a terminal in the project folder and runs
         claude --resume <session id>

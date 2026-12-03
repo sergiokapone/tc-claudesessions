@@ -1,7 +1,7 @@
 ## ClaudeSessions 1.8 — Total Commander plugins for Claude Code sessions
 
 ### What's new in 1.8
-- File system: **⌕ Search…** in the root: Enter asks for a text and opens `Search\<text>`, the sessions that contain it (any case, Latin and Cyrillic; nothing is indexed, about a second for 1 GB of sessions). `Search=0` removes the entry.
+- File system: **⌕ Search…** in the root: going into the folder asks for a text and lists the sessions that contain it (any case, Latin and Cyrillic; nothing is indexed, about a second for 1 GB of sessions). The first line shows the text; Enter on it asks for another. `Search=0` removes the folder.
 - Properties of a session show the model it ended with (not the first one it started with).
 
 ### What's new in 1.7
