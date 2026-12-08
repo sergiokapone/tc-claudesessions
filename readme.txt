@@ -1,4 +1,4 @@
-ClaudeSessions 1.8 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
+ClaudeSessions 1.9 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
 ====================================================================================
 
 Claude Code keeps every conversation as a *.jsonl file (folder "projects" in its
@@ -49,6 +49,10 @@ FILE SYSTEM (WFX)  "Claude sessions" in Network Neighborhood
     entry: Enter shows the project folder in the other panel.
     "> New session": Enter starts claude in the project folder (no --resume). Alt+Enter on a session:
     "Resume as a copy" (--fork-session, the original stays as it is).
+  - A project folder that was moved or renamed: resuming a session (or "The project has moved..."
+    in the project folder, or the Alt+Enter menu) moves its sessions to the new folder. The data
+    folder is renamed and only the cwd field in the session files is replaced. Close running
+    Claude sessions of that project first.
   - "Sessions trash - N" in the root when F8 has moved sessions there; Enter goes to it, F3 shows
     the sessions in it per project.
   - F3 on a folder is not possible in a file system plugin, so the folders have an "Overview"

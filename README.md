@@ -1,4 +1,9 @@
-## ClaudeSessions 1.8 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.9 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.9
+- **A moved or renamed project folder** no longer leaves its sessions stranded. Resuming such a session offers to move its sessions to the new folder (a folder with the same name nearby is suggested, or you choose one) and then resumes it. The project folder has a **The project has moved…** entry, and the Alt+Enter menu has the same command. The sessions data folder is renamed (memory goes with it) and only the `cwd` field in the session files is replaced: the conversations do not change and nothing is overwritten. Close running Claude sessions of that project first; Claude Code may ask again whether you trust the folder.
+- Messages and the folder picker follow Total Commander's dark / light theme.
+- The **Overview** entry has no ⓘ in its name any more (it has its icon) and comes first among the files when sorted by name.
 
 ### What's new in 1.8
 - File system: **⌕ Search…** in the root: going into the folder asks for a text and lists the sessions that contain it (any case, Latin and Cyrillic; nothing is indexed, about a second for 1 GB of sessions). The first line shows the text; Enter on it asks for another. A session opened from there (F3) is shown with the text highlighted, the first hit selected, and a line "⌕ «text» 3 / 17" above it; `]` / `[` jump to the next / previous hit. `Search=0` removes the folder.
@@ -75,7 +80,7 @@ An edited file is written back only over an existing skill, agent, memory or set
 
 **Sessions trash — N** appears in the root when F8 has moved sessions there; Enter or Alt+Enter goes to the real folder. Characters Windows does not allow in names (and dots, which Total Commander would take for an extension) are shown as look-alikes (`D∶∖Programs`, `2․1․330`).
 
-**Overview.** Total Commander does not ask a file system plugin to show a folder with F3, so every folder has an **ⓘ Overview** entry: F3 or Enter sums the folder up in Lister.
+**Overview.** Total Commander does not ask a file system plugin to show a folder with F3, so every folder has an **Overview** entry: F3 or Enter sums the folder up in Lister.
 - **All sessions**: number and size of the sessions, the first and the last one, active ones in the last 7 and 30 days, activity of the last 14 days as a bar chart, models, tokens (of the sessions already counted by the token columns), the biggest sessions.
 - **Projects**: every project with its sessions, size, last activity, memory and `CLAUDE.md`; projects whose folder no longer exists (resume will not work there).
 - **A project**: its folder, the same statistics, the newest sessions, its memory files, Claude files in the project folder (`CLAUDE.md`, `.mcp.json`, `.claude\settings.json`, ...).
