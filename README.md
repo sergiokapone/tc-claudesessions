@@ -1,7 +1,7 @@
 ## ClaudeSessions 1.10 — Total Commander plugins for Claude Code sessions
 
 ### What's new in 1.10
-- File system: **Sessions trash** is a folder inside the plugin now: the sessions you removed with F8 are listed like any others (title, date, size, the plugin's columns); F3 views them, F5 copies them. **F6** (or Alt+Enter › *Restore the session into its project*) puts a session back into its project; nothing is overwritten. The line **→ Go to the trash folder** shows the real folder; F3 on it gives the totals. F8 does not delete from the trash.
+- File system: **Sessions trash** is a folder inside the plugin now: the sessions you removed with F8 are listed like any others (title, date, size, the plugin's columns); F3 views them, F5 copies them. **F6** (or Alt+Enter › *Restore the session into its project*) puts a session back into its project; nothing is overwritten. The line **→ Go to the trash folder** shows the real folder; F3 on it gives the totals. **F8** in the trash deletes a session for good (Total Commander asks first).
 
 ### What's new in 1.9
 - **A moved or renamed project folder** no longer leaves its sessions stranded. Resuming such a session offers to move its sessions to the new folder (a folder with the same name nearby is suggested, or you choose one) and then resumes it. The project folder has a **The project has moved…** entry, and the Alt+Enter menu has the same command. The sessions data folder is renamed (memory goes with it) and only the `cwd` field in the session files is replaced: the conversations do not change and nothing is overwritten. Close running Claude sessions of that project first; Claude Code may ask again whether you trust the folder.
@@ -81,7 +81,7 @@ An edited file is written back only over an existing skill, agent, memory or set
 
 **Memory.** Every project folder has a **Memory** folder with the auto-memory files of that project (F3, F4 on the real files).
 
-**Sessions trash** appears in the root when F8 has moved sessions there: a folder with the removed sessions (F3 views, F5 copies, F6 restores) and the line *→ Go to the trash folder*. Characters Windows does not allow in names (and dots, which Total Commander would take for an extension) are shown as look-alikes (`D∶∖Programs`, `2․1․330`).
+**Sessions trash** appears in the root when F8 has moved sessions there: a folder with the removed sessions (F3 views, F5 copies, F6 restores, F8 deletes for good) and the line *→ Go to the trash folder*. Characters Windows does not allow in names (and dots, which Total Commander would take for an extension) are shown as look-alikes (`D∶∖Programs`, `2․1․330`).
 
 **Overview.** Total Commander does not ask a file system plugin to show a folder with F3, so every folder has an **Overview** entry: F3 or Enter sums the folder up in Lister.
 - **All sessions**: number and size of the sessions, the first and the last one, active ones in the last 7 and 30 days, activity of the last 14 days as a bar chart, models, tokens (of the sessions already counted by the token columns), the biggest sessions.
