@@ -1,4 +1,4 @@
-ClaudeSessions 1.10.1 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
+ClaudeSessions 1.11 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
 ====================================================================================
 
 Claude Code keeps every conversation as a *.jsonl file (folder "projects" in its
@@ -97,6 +97,8 @@ INSTALL
   -> "Claude sessions". If another plugin also handles JSONL, move this one up.
 
 SETTINGS  (ClaudeSessions.ini next to the DLL, see ClaudeSessions.ini.example)
+  The easy way: "Plugin settings" in the root of the file system, or Properties (Alt+Enter)
+  on the plugin folder in Network Neighborhood: a window with all the keys below.
   [view]  Language, Theme (auto = follow Total Commander), Results, Thinking, FontSize
   [fs]    Path         projects folder (default: found automatically)
           Enter        resume (default) or copy
@@ -114,12 +116,13 @@ SETTINGS  (ClaudeSessions.ini next to the DLL, see ClaudeSessions.ini.example)
           UpdateCommand  command for Enter on a newer version, placeholders {claude} {version} {channel}
           Settings     0 = no Settings folder
           Overview     0 = no "Overview" entry in the folders
+          SettingsEntry  0 = no "Plugin settings" row in the root
 
 NOTES
   - Only system DLLs are used. Sessions can contain private data (paths, command output,
     file contents): a Markdown export contains it too, so share exports with care.
-  - Resuming only works if the project folder still exists (Claude Code finds a session by
-    the folder it was started in).
+  - Claude Code finds a session by the folder it was started in. If that folder was moved,
+    resuming offers to move the sessions after it (see "The project has moved...").
   - The 32-bit build compiles from the same source but has had less testing than 64-bit.
   - Closed source, freeware. Downloads and issues: https://github.com/sergiokapone/tc-claudesessions
   - If you find this useful, see the Sponsor button on the GitHub page.

@@ -1,4 +1,5 @@
 ; ClaudeSessions.ini - put it next to the plugin DLL (each of the .wlx64 / .wfx64 / .wdx64 folders reads its own).
+; Easier: "Plugin settings" in the root of the file system (or Properties of the plugin folder) edits these keys in a window.
 ; Everything is optional; defaults are shown.
 
 [view]                       ; Lister
@@ -27,4 +28,5 @@
 ; WorkDir=1                 ; 0 = no "-> Working folder" entry in the project folders (Enter on it shows the project folder in the other panel)
 ; Search=1                 ; 0 = no "Search..." folder in the root (going into it asks for a text and lists the sessions that contain it)
 ; NewSession=1              ; 0 = no "New session" entry in the project folders (Enter on it starts claude there)
+; SettingsEntry=1          ; 0 = no "Plugin settings" row in the root (Properties of the plugin folder still opens the settings window)
 ; Log=0                     ; 1 = write what Total Commander asks the plugin for into ClaudeSessions.log (for bug reports)

@@ -1,4 +1,7 @@
-## ClaudeSessions 1.10 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.11 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.11
+- **Settings window**: the row **Plugin settings** in the root (or Properties / Alt+Enter on the plugin folder in Network Neighborhood) opens a window with all the keys of `ClaudeSessions.ini` on three tabs (start, panel, export and viewer): check boxes, fields with the default shown in grey, lists. Only changed keys are written; the viewer keys, theme and language go into the Lister's ini too. `SettingsEntry=0` hides the row.
 
 ### What's new in 1.10
 - File system: **Sessions trash** is a folder inside the plugin now: the sessions you removed with F8 are listed like any others (title, date, size, the plugin's columns); F3 views them, F5 copies them. **F6** (or Alt+Enter › *Restore the session into its project*) puts a session back into its project; nothing is overwritten. The line **→ Go to the trash folder** shows the real folder; F3 on it gives the totals. **F8** in the trash deletes a session for good (Total Commander asks first).
