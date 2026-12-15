@@ -1,4 +1,11 @@
-## ClaudeSessions 1.11 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.11.2 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.11.2
+- Buttons, tabs and check boxes of the settings window and of the dialogs are drawn smooth (anti-aliased, rounded) in the dark and the light theme.
+
+### What's new in 1.11.1
+- **Fixed the Markdown export** (F5 with ExportMd=1, and *Save as Markdown* in the viewer): messages longer than about 1 KB were cut, often in the middle of a character, so editors refused to open the file as UTF-8. Long messages are now exported whole.
+- The all-in-one zip now contains the three installers (WFX, WLX, WDX); open it and press Enter on each one.
 
 ### What's new in 1.11
 - **Settings window**: the row **Plugin settings** in the root (or Properties / Alt+Enter on the plugin folder in Network Neighborhood) opens a window with all the keys of `ClaudeSessions.ini` on three tabs (start, panel, export and viewer): check boxes, fields with the default shown in grey, lists. Only changed keys are written; the viewer keys, theme and language go into the Lister's ini too. `SettingsEntry=0` hides the row.
