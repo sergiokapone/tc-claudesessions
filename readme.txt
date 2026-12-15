@@ -1,4 +1,4 @@
-ClaudeSessions 1.11 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
+ClaudeSessions 1.11.1 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
 ====================================================================================
 
 Claude Code keeps every conversation as a *.jsonl file (folder "projects" in its
@@ -84,7 +84,9 @@ CONTENT (WDX)
   column sets made before have to be set up again (or fix the names with [view] Language=).
 
 INSTALL
-  Open one of the ClaudeSessions-*.zip installers in Total Commander (Enter) and confirm.
+  Open one of the ClaudeSessions-WFX/WLX/WDX-*.zip installers in Total Commander (Enter) and
+  confirm. ClaudeSessions-<version>.zip holds all three: open it and press Enter on each of the
+  three zips inside; Total Commander installs each part into its own plugin folder.
   Or copy the files and add them by hand:
     Lister:       Configuration > Options > Plugins > Lister plugins (WLX) > Add
                   detect string:  EXT="JSONL" | ([0]=239 & [1]=187 & [2]=191)
