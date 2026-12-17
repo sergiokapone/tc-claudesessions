@@ -3,7 +3,7 @@
 ; Everything is optional; defaults are shown.
 
 [view]                       ; Lister
-; Language=auto             ; auto (follows Total Commander), uk, ru, en
+; Language=auto             ; auto (follows Total Commander), en, or any code from lang\*.lng (uk, ru, ...)
 ; Theme=auto                ; auto (follows Total Commander), light, dark
 ; Results=1                 ; tool results: 0 hide, 1 short, 2 full   (key R in the viewer)
 ; Thinking=0                ; 1 = show the model's thinking          (key T)

@@ -1,4 +1,4 @@
-ClaudeSessions 1.11.2 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
+﻿ClaudeSessions 1.12 - Total Commander plugins for Claude Code sessions (32 and 64 bit)
 ====================================================================================
 
 Claude Code keeps every conversation as a *.jsonl file (folder "projects" in its
@@ -78,9 +78,9 @@ CONTENT (WDX)
   CacheReadTokens for *.jsonl files in ordinary folders too. Tokens = new input + cache
   writes + output (cache reads are counted separately). The prompt and token counts need
   the whole file and are calculated in the background.
-  The field names follow the language of Total Commander (in a Ukrainian TC: Назва, Початок,
-  Остання активність, Повідомлень, Проєкт, Модель, Id, Токени, Токени виводу, Токени з кешу;
-  in a Russian one: Название, Начало, ...). Changing the language of TC changes the names, so
+  The field names follow the language of Total Commander (in a Ukrainian TC: РќР°Р·РІР°, РџРѕС‡Р°С‚РѕРє,
+  РћСЃС‚Р°РЅРЅСЏ Р°РєС‚РёРІРЅС–СЃС‚СЊ, РџРѕРІС–РґРѕРјР»РµРЅСЊ, РџСЂРѕС”РєС‚, РњРѕРґРµР»СЊ, Id, РўРѕРєРµРЅРё, РўРѕРєРµРЅРё РІРёРІРѕРґСѓ, РўРѕРєРµРЅРё Р· РєРµС€Сѓ;
+  in a Russian one: РќР°Р·РІР°РЅРёРµ, РќР°С‡Р°Р»Рѕ, ...). Changing the language of TC changes the names, so
   column sets made before have to be set up again (or fix the names with [view] Language=).
 
 INSTALL
@@ -101,7 +101,8 @@ INSTALL
 SETTINGS  (ClaudeSessions.ini next to the DLL, see ClaudeSessions.ini.example)
   The easy way: "Plugin settings" in the root of the file system, or Properties (Alt+Enter)
   on the plugin folder in Network Neighborhood: a window with all the keys below.
-  [view]  Language, Theme (auto = follow Total Commander), Results, Thinking, FontSize
+  [view]  Language (auto = follow Total Commander, en, or any lang\<code>.lng file),
+          Theme (auto = follow Total Commander), Results, Thinking, FontSize
   [fs]    Path         projects folder (default: found automatically)
           Enter        resume (default) or copy
           Terminal     wt (default) or cmd
@@ -121,6 +122,8 @@ SETTINGS  (ClaudeSessions.ini next to the DLL, see ClaudeSessions.ini.example)
           SettingsEntry  0 = no "Plugin settings" row in the root
 
 NOTES
+  - Localizations live in UTF-8 files under lang\*.lng (en.lng template, uk.lng, ru.lng).
+    English is built in; copy lang\en.lng to lang\<code>.lng to add a new language.
   - Only system DLLs are used. Sessions can contain private data (paths, command output,
     file contents): a Markdown export contains it too, so share exports with care.
   - Claude Code finds a session by the folder it was started in. If that folder was moved,

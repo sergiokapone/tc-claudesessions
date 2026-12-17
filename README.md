@@ -1,4 +1,9 @@
-## ClaudeSessions 1.11.2 — Total Commander plugins for Claude Code sessions
+## ClaudeSessions 1.12 — Total Commander plugins for Claude Code sessions
+
+### What's new in 1.12
+- **External localizations (`lang\*.lng`).** All UI strings (file system, Lister, content columns, settings window, message boxes) now live in UTF-8 `lang\*.lng` files (`en.lng` template, `uk.lng`, `ru.lng`) with built-in English fallback and format-specifier validation. The Settings window discovers new `lang\*.lng` files automatically — copy `lang\en.lng` to `lang\<code>.lng` to add a language.
+- **GDI+ smooth dialogs and icons.** Message boxes now draw anti-aliased round icon badges (`?`, `!`, `i`, `×`), DPI-scaled rounded buttons, scrollable text for long messages, `Ctrl+C` copy, and monitor work-area clamping. The Settings window DPI-scales checkboxes, tabs and buttons cleanly (`Ctrl+Tab` switches tabs) with localized Theme and Language drop-downs.
+- **Crisp icons:** added a dedicated magnifying-glass icon for **Search** (`cs_search.ico`) and rebuilt `cs_plugcfg.ico` with 4× supersampling (16–256 px).
 
 ### What's new in 1.11.2
 - Buttons, tabs and check boxes of the settings window and of the dialogs are drawn smooth (anti-aliased, rounded) in the dark and the light theme.
